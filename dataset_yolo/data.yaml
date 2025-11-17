@@ -1,0 +1,6 @@
+train: C:/Users/Mayank/Desktop/ALPR_Project/dataset_yolo/images/train
+val: C:/Users/Mayank/Desktop/ALPR_Project/dataset_yolo/images/val
+test: C:/Users/Mayank/Desktop/ALPR_Project/dataset_yolo/images/test
+
+nc: 1
+names: ['license_plate']
